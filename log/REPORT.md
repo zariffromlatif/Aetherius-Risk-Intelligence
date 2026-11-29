@@ -1,35 +1,35 @@
 # Aetherius Forward Test — Live Report
 
-- Runs: 44 (2026-10-16T08:12:28Z → 2026-11-28T10:23:46Z), ~6.1 weeks
+- Runs: 45 (2026-10-16T08:12:28Z → 2026-11-29T10:20:21Z), ~6.3 weeks
 - Watchlist SHA-256: `5bde996cb7b19a6cb1af4cf24ecde6c6fce73a71d7731a8d8cdf337154fca3d0`
-- Matched observations logged: 313
-- Shippable flags: 14 (2.3 per week across the whole list)
-- Runs with fetch errors: 43
+- Matched observations logged: 333
+- Shippable flags: 14 (2.2 per week across the whole list)
+- Runs with fetch errors: 44
 
 ## Alert burden by name
 
-News fetch failures count runs (of 44) in which GDELT returned nothing for that name; those days are coverage gaps, not quiet days.
+News fetch failures count runs (of 45) in which GDELT returned nothing for that name; those days are coverage gaps, not quiet days.
 
 | Ticker | Matched obs | Flags | Flags / week | Labeled | Material | Not material | News fetch failures |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| AAPL | 14 | 0 | 0.00 | 0 | 0 | 0 | 9 |
-| AMZN | 14 | 0 | 0.00 | 0 | 0 | 0 | 37 |
+| AAPL | 14 | 0 | 0.00 | 0 | 0 | 0 | 10 |
+| AMZN | 15 | 0 | 0.00 | 0 | 0 | 0 | 38 |
 | BA | 4 | 0 | 0.00 | 0 | 0 | 0 | 16 |
-| BAC | 9 | 0 | 0.00 | 0 | 0 | 0 | 8 |
+| BAC | 9 | 0 | 0.00 | 0 | 0 | 0 | 9 |
 | COIN | 4 | 0 | 0.00 | 0 | 0 | 0 | 16 |
-| DIS | 6 | 1 | 0.16 | 0 | 0 | 0 | 14 |
-| GM | 8 | 0 | 0.00 | 0 | 0 | 0 | 18 |
-| GOOGL | 20 | 3 | 0.49 | 0 | 0 | 0 | 10 |
+| DIS | 7 | 1 | 0.16 | 0 | 0 | 0 | 14 |
+| GM | 9 | 0 | 0.00 | 0 | 0 | 0 | 18 |
+| GOOGL | 23 | 3 | 0.48 | 0 | 0 | 0 | 10 |
 | GS | 13 | 0 | 0.00 | 0 | 0 | 0 | 15 |
-| INTC | 19 | 3 | 0.49 | 0 | 0 | 0 | 15 |
+| INTC | 21 | 3 | 0.48 | 0 | 0 | 0 | 15 |
 | JPM | 14 | 0 | 0.00 | 0 | 0 | 0 | 10 |
 | META | 16 | 1 | 0.16 | 0 | 0 | 0 | 10 |
-| MSFT | 27 | 1 | 0.16 | 0 | 0 | 0 | 6 |
+| MSFT | 28 | 1 | 0.16 | 0 | 0 | 0 | 6 |
 | NKE | 6 | 0 | 0.00 | 0 | 0 | 0 | 16 |
-| NVDA | 74 | 3 | 0.49 | 0 | 0 | 0 | 7 |
-| PFE | 10 | 0 | 0.00 | 0 | 0 | 0 | 14 |
-| TSLA | 39 | 2 | 0.33 | 1 | 0 | 1 | 10 |
-| WFC | 3 | 0 | 0.00 | 0 | 0 | 0 | 15 |
+| NVDA | 84 | 3 | 0.48 | 0 | 0 | 0 | 7 |
+| PFE | 10 | 0 | 0.00 | 0 | 0 | 0 | 15 |
+| TSLA | 40 | 2 | 0.32 | 1 | 0 | 1 | 10 |
+| WFC | 3 | 0 | 0.00 | 0 | 0 | 0 | 16 |
 | XOM | 10 | 0 | 0.00 | 0 | 0 | 0 | 15 |
 | ZION | 3 | 0 | 0.00 | 0 | 0 | 0 | 15 |
 
