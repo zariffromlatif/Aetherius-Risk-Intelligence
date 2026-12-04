@@ -1,37 +1,37 @@
 # Aetherius Forward Test — Live Report
 
-- Runs: 48 (2026-10-16T08:12:28Z → 2026-12-03T00:26:02Z), ~6.7 weeks
+- Runs: 49 (2026-10-16T08:12:28Z → 2026-12-04T03:09:03Z), ~6.9 weeks
 - Watchlist SHA-256: `5bde996cb7b19a6cb1af4cf24ecde6c6fce73a71d7731a8d8cdf337154fca3d0`
-- Matched observations logged: 361
-- Shippable flags: 16 (2.4 per week across the whole list)
-- Runs with fetch errors: 47
+- Matched observations logged: 364
+- Shippable flags: 16 (2.3 per week across the whole list)
+- Runs with fetch errors: 48
 
 ## Alert burden by name
 
-News fetch failures count runs (of 48) in which GDELT returned nothing for that name; those days are coverage gaps, not quiet days.
+News fetch failures count runs (of 49) in which GDELT returned nothing for that name; those days are coverage gaps, not quiet days.
 
 | Ticker | Matched obs | Flags | Flags / week | Labeled | Material | Not material | News fetch failures |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| AAPL | 14 | 0 | 0.00 | 0 | 0 | 0 | 11 |
-| AMZN | 17 | 0 | 0.00 | 0 | 0 | 0 | 41 |
+| AAPL | 14 | 0 | 0.00 | 0 | 0 | 0 | 12 |
+| AMZN | 17 | 0 | 0.00 | 0 | 0 | 0 | 42 |
 | BA | 4 | 0 | 0.00 | 0 | 0 | 0 | 17 |
 | BAC | 9 | 0 | 0.00 | 0 | 0 | 0 | 10 |
-| COIN | 5 | 0 | 0.00 | 0 | 0 | 0 | 18 |
-| DIS | 8 | 1 | 0.15 | 0 | 0 | 0 | 14 |
-| GM | 9 | 0 | 0.00 | 0 | 0 | 0 | 19 |
-| GOOGL | 28 | 3 | 0.45 | 0 | 0 | 0 | 10 |
-| GS | 13 | 0 | 0.00 | 0 | 0 | 0 | 16 |
-| INTC | 21 | 3 | 0.45 | 0 | 0 | 0 | 17 |
+| COIN | 5 | 0 | 0.00 | 0 | 0 | 0 | 19 |
+| DIS | 10 | 1 | 0.15 | 0 | 0 | 0 | 14 |
+| GM | 9 | 0 | 0.00 | 0 | 0 | 0 | 20 |
+| GOOGL | 29 | 3 | 0.44 | 0 | 0 | 0 | 10 |
+| GS | 13 | 0 | 0.00 | 0 | 0 | 0 | 17 |
+| INTC | 21 | 3 | 0.44 | 0 | 0 | 0 | 18 |
 | JPM | 14 | 0 | 0.00 | 0 | 0 | 0 | 11 |
-| META | 16 | 1 | 0.15 | 0 | 0 | 0 | 10 |
+| META | 16 | 1 | 0.15 | 0 | 0 | 0 | 11 |
 | MSFT | 28 | 1 | 0.15 | 0 | 0 | 0 | 7 |
-| NKE | 6 | 0 | 0.00 | 0 | 0 | 0 | 17 |
-| NVDA | 98 | 5 | 0.74 | 0 | 0 | 0 | 7 |
+| NKE | 6 | 0 | 0.00 | 0 | 0 | 0 | 18 |
+| NVDA | 98 | 5 | 0.73 | 0 | 0 | 0 | 8 |
 | PFE | 10 | 0 | 0.00 | 0 | 0 | 0 | 17 |
-| TSLA | 45 | 2 | 0.30 | 1 | 0 | 1 | 10 |
+| TSLA | 45 | 2 | 0.29 | 1 | 0 | 1 | 11 |
 | WFC | 3 | 0 | 0.00 | 0 | 0 | 0 | 17 |
-| XOM | 10 | 0 | 0.00 | 0 | 0 | 0 | 17 |
-| ZION | 3 | 0 | 0.00 | 0 | 0 | 0 | 15 |
+| XOM | 10 | 0 | 0.00 | 0 | 0 | 0 | 18 |
+| ZION | 3 | 0 | 0.00 | 0 | 0 | 0 | 16 |
 
 ## Precision (human-labeled)
 
@@ -56,6 +56,7 @@ A flag that mostly follows a fall (negative *before*) is reporting the move, not
 | GOOGL | 2026-11-20T00:15:00Z | -8.7% | +0.8% | -2.7% | Stock Market Today , Nov . 19 : Alphabet Shares Fall as Anthropic Nasd |
 | NVDA | 2026-11-20T00:15:00Z | -12.2% | +3.1% | -14.0% | Stock Market Today , Nov . 19 : Nvidia Slides as Investors Weigh CEO T |
 | GOOGL | 2026-11-20T00:15:00Z | -8.7% | +0.8% | -2.7% | Stock Market Today , Nov . 19 : Stock Market Today , Nov . 19 : Alphab |
+| MSFT | 2026-11-26T23:45:00Z | -3.6% | -4.7% | -4.7% | Tech Stock Sell - Off : Down 13 %, Is Microsoft a Buy Now ?  |
 
 - Flags followed by a ≥10% drawdown within 5 sessions: 3
 - Flags preceded by a ≥10% fall in the prior 5 sessions: 5
