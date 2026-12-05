@@ -1,37 +1,37 @@
 # Aetherius Forward Test — Live Report
 
-- Runs: 49 (2026-10-16T08:12:28Z → 2026-12-04T03:09:03Z), ~6.9 weeks
+- Runs: 50 (2026-10-16T08:12:28Z → 2026-12-05T10:40:17Z), ~7.1 weeks
 - Watchlist SHA-256: `5bde996cb7b19a6cb1af4cf24ecde6c6fce73a71d7731a8d8cdf337154fca3d0`
-- Matched observations logged: 364
-- Shippable flags: 16 (2.3 per week across the whole list)
-- Runs with fetch errors: 48
+- Matched observations logged: 368
+- Shippable flags: 16 (2.2 per week across the whole list)
+- Runs with fetch errors: 49
 
 ## Alert burden by name
 
-News fetch failures count runs (of 49) in which GDELT returned nothing for that name; those days are coverage gaps, not quiet days.
+News fetch failures count runs (of 50) in which GDELT returned nothing for that name; those days are coverage gaps, not quiet days.
 
 | Ticker | Matched obs | Flags | Flags / week | Labeled | Material | Not material | News fetch failures |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| AAPL | 14 | 0 | 0.00 | 0 | 0 | 0 | 12 |
-| AMZN | 17 | 0 | 0.00 | 0 | 0 | 0 | 42 |
-| BA | 4 | 0 | 0.00 | 0 | 0 | 0 | 17 |
+| AAPL | 15 | 0 | 0.00 | 0 | 0 | 0 | 12 |
+| AMZN | 18 | 0 | 0.00 | 0 | 0 | 0 | 43 |
+| BA | 4 | 0 | 0.00 | 0 | 0 | 0 | 18 |
 | BAC | 9 | 0 | 0.00 | 0 | 0 | 0 | 10 |
 | COIN | 5 | 0 | 0.00 | 0 | 0 | 0 | 19 |
-| DIS | 10 | 1 | 0.15 | 0 | 0 | 0 | 14 |
+| DIS | 10 | 1 | 0.14 | 0 | 0 | 0 | 15 |
 | GM | 9 | 0 | 0.00 | 0 | 0 | 0 | 20 |
-| GOOGL | 29 | 3 | 0.44 | 0 | 0 | 0 | 10 |
+| GOOGL | 29 | 3 | 0.42 | 0 | 0 | 0 | 10 |
 | GS | 13 | 0 | 0.00 | 0 | 0 | 0 | 17 |
-| INTC | 21 | 3 | 0.44 | 0 | 0 | 0 | 18 |
+| INTC | 21 | 3 | 0.42 | 0 | 0 | 0 | 19 |
 | JPM | 14 | 0 | 0.00 | 0 | 0 | 0 | 11 |
-| META | 16 | 1 | 0.15 | 0 | 0 | 0 | 11 |
-| MSFT | 28 | 1 | 0.15 | 0 | 0 | 0 | 7 |
+| META | 16 | 1 | 0.14 | 0 | 0 | 0 | 11 |
+| MSFT | 28 | 1 | 0.14 | 0 | 0 | 0 | 8 |
 | NKE | 6 | 0 | 0.00 | 0 | 0 | 0 | 18 |
-| NVDA | 98 | 5 | 0.73 | 0 | 0 | 0 | 8 |
-| PFE | 10 | 0 | 0.00 | 0 | 0 | 0 | 17 |
-| TSLA | 45 | 2 | 0.29 | 1 | 0 | 1 | 11 |
+| NVDA | 99 | 5 | 0.70 | 0 | 0 | 0 | 9 |
+| PFE | 10 | 0 | 0.00 | 0 | 0 | 0 | 18 |
+| TSLA | 46 | 2 | 0.28 | 1 | 0 | 1 | 11 |
 | WFC | 3 | 0 | 0.00 | 0 | 0 | 0 | 17 |
 | XOM | 10 | 0 | 0.00 | 0 | 0 | 0 | 18 |
-| ZION | 3 | 0 | 0.00 | 0 | 0 | 0 | 16 |
+| ZION | 3 | 0 | 0.00 | 0 | 0 | 0 | 17 |
 
 ## Precision (human-labeled)
 
@@ -57,6 +57,8 @@ A flag that mostly follows a fall (negative *before*) is reporting the move, not
 | NVDA | 2026-11-20T00:15:00Z | -12.2% | +3.1% | -14.0% | Stock Market Today , Nov . 19 : Nvidia Slides as Investors Weigh CEO T |
 | GOOGL | 2026-11-20T00:15:00Z | -8.7% | +0.8% | -2.7% | Stock Market Today , Nov . 19 : Stock Market Today , Nov . 19 : Alphab |
 | MSFT | 2026-11-26T23:45:00Z | -3.6% | -4.7% | -4.7% | Tech Stock Sell - Off : Down 13 %, Is Microsoft a Buy Now ?  |
+| NVDA | 2026-11-29T15:30:00Z | +3.1% | -7.8% | -7.8% | Nvidia Stock Fell Below $150 Again , Even With Jensen Huang Back . Is  |
+| NVDA | 2026-11-29T16:15:00Z | +3.1% | -7.8% | -7.8% | Nvidia Stock Fell Below $150 Again , Even With Jensen Huang Back . Is  |
 
 - Flags followed by a ≥10% drawdown within 5 sessions: 3
 - Flags preceded by a ≥10% fall in the prior 5 sessions: 5
