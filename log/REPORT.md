@@ -1,37 +1,37 @@
 # Aetherius Forward Test — Live Report
 
-- Runs: 53 (2026-10-16T08:12:28Z → 2026-12-08T13:11:15Z), ~7.6 weeks
+- Runs: 54 (2026-10-16T08:12:28Z → 2026-12-09T14:49:02Z), ~7.7 weeks
 - Watchlist SHA-256: `5bde996cb7b19a6cb1af4cf24ecde6c6fce73a71d7731a8d8cdf337154fca3d0`
-- Matched observations logged: 373
+- Matched observations logged: 374
 - Shippable flags: 17 (2.2 per week across the whole list)
-- Runs with fetch errors: 52
+- Runs with fetch errors: 53
 
 ## Alert burden by name
 
-News fetch failures count runs (of 53) in which GDELT returned nothing for that name; those days are coverage gaps, not quiet days.
+News fetch failures count runs (of 54) in which GDELT returned nothing for that name; those days are coverage gaps, not quiet days.
 
 | Ticker | Matched obs | Flags | Flags / week | Labeled | Material | Not material | News fetch failures |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| AAPL | 15 | 0 | 0.00 | 0 | 0 | 0 | 12 |
-| AMZN | 18 | 0 | 0.00 | 0 | 0 | 0 | 46 |
-| BA | 4 | 0 | 0.00 | 0 | 0 | 0 | 19 |
+| AAPL | 15 | 0 | 0.00 | 0 | 0 | 0 | 13 |
+| AMZN | 18 | 0 | 0.00 | 0 | 0 | 0 | 47 |
+| BA | 4 | 0 | 0.00 | 0 | 0 | 0 | 20 |
 | BAC | 9 | 0 | 0.00 | 0 | 0 | 0 | 11 |
-| COIN | 5 | 0 | 0.00 | 0 | 0 | 0 | 21 |
-| DIS | 10 | 1 | 0.13 | 0 | 0 | 0 | 17 |
-| GM | 9 | 0 | 0.00 | 0 | 0 | 0 | 22 |
-| GOOGL | 29 | 3 | 0.40 | 0 | 0 | 0 | 11 |
+| COIN | 5 | 0 | 0.00 | 0 | 0 | 0 | 22 |
+| DIS | 10 | 1 | 0.13 | 0 | 0 | 0 | 18 |
+| GM | 9 | 0 | 0.00 | 0 | 0 | 0 | 23 |
+| GOOGL | 29 | 3 | 0.39 | 0 | 0 | 0 | 12 |
 | GS | 13 | 0 | 0.00 | 0 | 0 | 0 | 17 |
-| INTC | 21 | 3 | 0.40 | 0 | 0 | 0 | 21 |
+| INTC | 21 | 3 | 0.39 | 0 | 0 | 0 | 21 |
 | JPM | 15 | 0 | 0.00 | 0 | 0 | 0 | 12 |
-| META | 16 | 1 | 0.13 | 0 | 0 | 0 | 12 |
-| MSFT | 28 | 1 | 0.13 | 0 | 0 | 0 | 9 |
-| NKE | 6 | 0 | 0.00 | 0 | 0 | 0 | 18 |
-| NVDA | 102 | 6 | 0.79 | 0 | 0 | 0 | 9 |
+| META | 17 | 1 | 0.13 | 0 | 0 | 0 | 13 |
+| MSFT | 28 | 1 | 0.13 | 0 | 0 | 0 | 10 |
+| NKE | 6 | 0 | 0.00 | 0 | 0 | 0 | 19 |
+| NVDA | 102 | 6 | 0.78 | 0 | 0 | 0 | 9 |
 | PFE | 10 | 0 | 0.00 | 0 | 0 | 0 | 19 |
-| TSLA | 47 | 2 | 0.26 | 1 | 0 | 1 | 11 |
+| TSLA | 47 | 2 | 0.26 | 1 | 0 | 1 | 12 |
 | WFC | 3 | 0 | 0.00 | 0 | 0 | 0 | 18 |
 | XOM | 10 | 0 | 0.00 | 0 | 0 | 0 | 19 |
-| ZION | 3 | 0 | 0.00 | 0 | 0 | 0 | 17 |
+| ZION | 3 | 0 | 0.00 | 0 | 0 | 0 | 18 |
 
 ## Precision (human-labeled)
 
