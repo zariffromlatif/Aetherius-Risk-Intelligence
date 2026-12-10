@@ -1,41 +1,41 @@
 # Aetherius Forward Test — Live Report
 
-- Runs: 54 (2026-10-16T08:12:28Z → 2026-12-09T14:49:02Z), ~7.7 weeks
+- Runs: 55 (2026-10-16T08:12:28Z → 2026-12-10T16:50:16Z), ~7.9 weeks
 - Watchlist SHA-256: `5bde996cb7b19a6cb1af4cf24ecde6c6fce73a71d7731a8d8cdf337154fca3d0`
-- Matched observations logged: 374
-- Shippable flags: 17 (2.2 per week across the whole list)
-- Runs with fetch errors: 53
+- Matched observations logged: 383
+- Shippable flags: 18 (2.3 per week across the whole list)
+- Runs with fetch errors: 54
 
 ## Alert burden by name
 
-News fetch failures count runs (of 54) in which GDELT returned nothing for that name; those days are coverage gaps, not quiet days.
+News fetch failures count runs (of 55) in which GDELT returned nothing for that name; those days are coverage gaps, not quiet days.
 
 | Ticker | Matched obs | Flags | Flags / week | Labeled | Material | Not material | News fetch failures |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | AAPL | 15 | 0 | 0.00 | 0 | 0 | 0 | 13 |
-| AMZN | 18 | 0 | 0.00 | 0 | 0 | 0 | 47 |
+| AMZN | 18 | 0 | 0.00 | 0 | 0 | 0 | 48 |
 | BA | 4 | 0 | 0.00 | 0 | 0 | 0 | 20 |
 | BAC | 9 | 0 | 0.00 | 0 | 0 | 0 | 11 |
-| COIN | 5 | 0 | 0.00 | 0 | 0 | 0 | 22 |
-| DIS | 10 | 1 | 0.13 | 0 | 0 | 0 | 18 |
+| COIN | 5 | 0 | 0.00 | 0 | 0 | 0 | 23 |
+| DIS | 10 | 1 | 0.13 | 0 | 0 | 0 | 19 |
 | GM | 9 | 0 | 0.00 | 0 | 0 | 0 | 23 |
-| GOOGL | 29 | 3 | 0.39 | 0 | 0 | 0 | 12 |
+| GOOGL | 29 | 3 | 0.38 | 0 | 0 | 0 | 13 |
 | GS | 13 | 0 | 0.00 | 0 | 0 | 0 | 17 |
-| INTC | 21 | 3 | 0.39 | 0 | 0 | 0 | 21 |
+| INTC | 22 | 3 | 0.38 | 0 | 0 | 0 | 21 |
 | JPM | 15 | 0 | 0.00 | 0 | 0 | 0 | 12 |
-| META | 17 | 1 | 0.13 | 0 | 0 | 0 | 13 |
-| MSFT | 28 | 1 | 0.13 | 0 | 0 | 0 | 10 |
-| NKE | 6 | 0 | 0.00 | 0 | 0 | 0 | 19 |
-| NVDA | 102 | 6 | 0.78 | 0 | 0 | 0 | 9 |
-| PFE | 10 | 0 | 0.00 | 0 | 0 | 0 | 19 |
-| TSLA | 47 | 2 | 0.26 | 1 | 0 | 1 | 12 |
+| META | 17 | 1 | 0.13 | 0 | 0 | 0 | 14 |
+| MSFT | 29 | 1 | 0.13 | 0 | 0 | 0 | 11 |
+| NKE | 6 | 0 | 0.00 | 0 | 0 | 0 | 20 |
+| NVDA | 107 | 7 | 0.89 | 0 | 0 | 0 | 9 |
+| PFE | 10 | 0 | 0.00 | 0 | 0 | 0 | 20 |
+| TSLA | 49 | 2 | 0.25 | 1 | 0 | 1 | 12 |
 | WFC | 3 | 0 | 0.00 | 0 | 0 | 0 | 18 |
 | XOM | 10 | 0 | 0.00 | 0 | 0 | 0 | 19 |
 | ZION | 3 | 0 | 0.00 | 0 | 0 | 0 | 18 |
 
 ## Precision (human-labeled)
 
-0 of 1 labeled flags judged material (0%). 16 flags still unlabeled.
+0 of 1 labeled flags judged material (0%). 17 flags still unlabeled.
 
 ## Price context (5 trading days before / after each flag)
 
