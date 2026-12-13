@@ -1,41 +1,41 @@
 # Aetherius Forward Test — Live Report
 
-- Runs: 57 (2026-10-16T08:12:28Z → 2026-12-12T16:52:26Z), ~8.1 weeks
+- Runs: 58 (2026-10-16T08:12:28Z → 2026-12-13T15:57:13Z), ~8.3 weeks
 - Watchlist SHA-256: `5bde996cb7b19a6cb1af4cf24ecde6c6fce73a71d7731a8d8cdf337154fca3d0`
-- Matched observations logged: 383
-- Shippable flags: 18 (2.2 per week across the whole list)
-- Runs with fetch errors: 56
+- Matched observations logged: 384
+- Shippable flags: 19 (2.3 per week across the whole list)
+- Runs with fetch errors: 57
 
 ## Alert burden by name
 
-News fetch failures count runs (of 57) in which GDELT returned nothing for that name; those days are coverage gaps, not quiet days.
+News fetch failures count runs (of 58) in which GDELT returned nothing for that name; those days are coverage gaps, not quiet days.
 
 | Ticker | Matched obs | Flags | Flags / week | Labeled | Material | Not material | News fetch failures |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | AAPL | 15 | 0 | 0.00 | 0 | 0 | 0 | 13 |
-| AMZN | 18 | 0 | 0.00 | 0 | 0 | 0 | 50 |
+| AMZN | 18 | 0 | 0.00 | 0 | 0 | 0 | 51 |
 | BA | 4 | 0 | 0.00 | 0 | 0 | 0 | 21 |
 | BAC | 9 | 0 | 0.00 | 0 | 0 | 0 | 12 |
 | COIN | 5 | 0 | 0.00 | 0 | 0 | 0 | 23 |
 | DIS | 10 | 1 | 0.12 | 0 | 0 | 0 | 20 |
 | GM | 9 | 0 | 0.00 | 0 | 0 | 0 | 24 |
-| GOOGL | 29 | 3 | 0.37 | 0 | 0 | 0 | 13 |
-| GS | 13 | 0 | 0.00 | 0 | 0 | 0 | 17 |
-| INTC | 22 | 3 | 0.37 | 0 | 0 | 0 | 21 |
+| GOOGL | 29 | 3 | 0.36 | 0 | 0 | 0 | 13 |
+| GS | 13 | 0 | 0.00 | 0 | 0 | 0 | 18 |
+| INTC | 22 | 3 | 0.36 | 0 | 0 | 0 | 21 |
 | JPM | 15 | 0 | 0.00 | 0 | 0 | 0 | 12 |
 | META | 17 | 1 | 0.12 | 0 | 0 | 0 | 14 |
 | MSFT | 29 | 1 | 0.12 | 0 | 0 | 0 | 12 |
 | NKE | 6 | 0 | 0.00 | 0 | 0 | 0 | 21 |
-| NVDA | 107 | 7 | 0.86 | 0 | 0 | 0 | 11 |
+| NVDA | 107 | 7 | 0.84 | 0 | 0 | 0 | 12 |
 | PFE | 10 | 0 | 0.00 | 0 | 0 | 0 | 20 |
-| TSLA | 49 | 2 | 0.25 | 1 | 0 | 1 | 13 |
+| TSLA | 50 | 3 | 0.36 | 1 | 0 | 1 | 13 |
 | WFC | 3 | 0 | 0.00 | 0 | 0 | 0 | 18 |
 | XOM | 10 | 0 | 0.00 | 0 | 0 | 0 | 20 |
 | ZION | 3 | 0 | 0.00 | 0 | 0 | 0 | 18 |
 
 ## Precision (human-labeled)
 
-0 of 1 labeled flags judged material (0%). 17 flags still unlabeled.
+0 of 1 labeled flags judged material (0%). 18 flags still unlabeled.
 
 ## Price context (5 trading days before / after each flag)
 
