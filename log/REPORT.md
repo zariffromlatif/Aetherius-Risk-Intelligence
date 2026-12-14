@@ -1,19 +1,19 @@
 # Aetherius Forward Test — Live Report
 
-- Runs: 58 (2026-10-16T08:12:28Z → 2026-12-13T15:57:13Z), ~8.3 weeks
+- Runs: 59 (2026-10-16T08:12:28Z → 2026-12-14T17:22:20Z), ~8.4 weeks
 - Watchlist SHA-256: `5bde996cb7b19a6cb1af4cf24ecde6c6fce73a71d7731a8d8cdf337154fca3d0`
 - Matched observations logged: 384
 - Shippable flags: 19 (2.3 per week across the whole list)
-- Runs with fetch errors: 57
+- Runs with fetch errors: 58
 
 ## Alert burden by name
 
-News fetch failures count runs (of 58) in which GDELT returned nothing for that name; those days are coverage gaps, not quiet days.
+News fetch failures count runs (of 59) in which GDELT returned nothing for that name; those days are coverage gaps, not quiet days.
 
 | Ticker | Matched obs | Flags | Flags / week | Labeled | Material | Not material | News fetch failures |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | AAPL | 15 | 0 | 0.00 | 0 | 0 | 0 | 13 |
-| AMZN | 18 | 0 | 0.00 | 0 | 0 | 0 | 51 |
+| AMZN | 18 | 0 | 0.00 | 0 | 0 | 0 | 52 |
 | BA | 4 | 0 | 0.00 | 0 | 0 | 0 | 21 |
 | BAC | 9 | 0 | 0.00 | 0 | 0 | 0 | 12 |
 | COIN | 5 | 0 | 0.00 | 0 | 0 | 0 | 23 |
@@ -21,16 +21,16 @@ News fetch failures count runs (of 58) in which GDELT returned nothing for that 
 | GM | 9 | 0 | 0.00 | 0 | 0 | 0 | 24 |
 | GOOGL | 29 | 3 | 0.36 | 0 | 0 | 0 | 13 |
 | GS | 13 | 0 | 0.00 | 0 | 0 | 0 | 18 |
-| INTC | 22 | 3 | 0.36 | 0 | 0 | 0 | 21 |
-| JPM | 15 | 0 | 0.00 | 0 | 0 | 0 | 12 |
+| INTC | 22 | 3 | 0.36 | 0 | 0 | 0 | 22 |
+| JPM | 15 | 0 | 0.00 | 0 | 0 | 0 | 13 |
 | META | 17 | 1 | 0.12 | 0 | 0 | 0 | 14 |
 | MSFT | 29 | 1 | 0.12 | 0 | 0 | 0 | 12 |
 | NKE | 6 | 0 | 0.00 | 0 | 0 | 0 | 21 |
-| NVDA | 107 | 7 | 0.84 | 0 | 0 | 0 | 12 |
+| NVDA | 107 | 7 | 0.83 | 0 | 0 | 0 | 12 |
 | PFE | 10 | 0 | 0.00 | 0 | 0 | 0 | 20 |
 | TSLA | 50 | 3 | 0.36 | 1 | 0 | 1 | 13 |
 | WFC | 3 | 0 | 0.00 | 0 | 0 | 0 | 18 |
-| XOM | 10 | 0 | 0.00 | 0 | 0 | 0 | 20 |
+| XOM | 10 | 0 | 0.00 | 0 | 0 | 0 | 21 |
 | ZION | 3 | 0 | 0.00 | 0 | 0 | 0 | 18 |
 
 ## Precision (human-labeled)
