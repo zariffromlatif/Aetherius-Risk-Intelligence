@@ -1,35 +1,35 @@
 # Aetherius Forward Test — Live Report
 
-- Runs: 59 (2026-10-16T08:12:28Z → 2026-12-14T17:22:20Z), ~8.4 weeks
+- Runs: 60 (2026-10-16T08:12:28Z → 2026-12-15T21:38:35Z), ~8.6 weeks
 - Watchlist SHA-256: `5bde996cb7b19a6cb1af4cf24ecde6c6fce73a71d7731a8d8cdf337154fca3d0`
-- Matched observations logged: 384
-- Shippable flags: 19 (2.3 per week across the whole list)
-- Runs with fetch errors: 58
+- Matched observations logged: 387
+- Shippable flags: 19 (2.2 per week across the whole list)
+- Runs with fetch errors: 59
 
 ## Alert burden by name
 
-News fetch failures count runs (of 59) in which GDELT returned nothing for that name; those days are coverage gaps, not quiet days.
+News fetch failures count runs (of 60) in which GDELT returned nothing for that name; those days are coverage gaps, not quiet days.
 
 | Ticker | Matched obs | Flags | Flags / week | Labeled | Material | Not material | News fetch failures |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | AAPL | 15 | 0 | 0.00 | 0 | 0 | 0 | 13 |
-| AMZN | 18 | 0 | 0.00 | 0 | 0 | 0 | 52 |
-| BA | 4 | 0 | 0.00 | 0 | 0 | 0 | 21 |
-| BAC | 9 | 0 | 0.00 | 0 | 0 | 0 | 12 |
-| COIN | 5 | 0 | 0.00 | 0 | 0 | 0 | 23 |
-| DIS | 10 | 1 | 0.12 | 0 | 0 | 0 | 20 |
-| GM | 9 | 0 | 0.00 | 0 | 0 | 0 | 24 |
-| GOOGL | 29 | 3 | 0.36 | 0 | 0 | 0 | 13 |
+| AMZN | 18 | 0 | 0.00 | 0 | 0 | 0 | 53 |
+| BA | 4 | 0 | 0.00 | 0 | 0 | 0 | 22 |
+| BAC | 9 | 0 | 0.00 | 0 | 0 | 0 | 13 |
+| COIN | 5 | 0 | 0.00 | 0 | 0 | 0 | 24 |
+| DIS | 10 | 1 | 0.12 | 0 | 0 | 0 | 21 |
+| GM | 10 | 0 | 0.00 | 0 | 0 | 0 | 25 |
+| GOOGL | 29 | 3 | 0.35 | 0 | 0 | 0 | 13 |
 | GS | 13 | 0 | 0.00 | 0 | 0 | 0 | 18 |
-| INTC | 22 | 3 | 0.36 | 0 | 0 | 0 | 22 |
-| JPM | 15 | 0 | 0.00 | 0 | 0 | 0 | 13 |
-| META | 17 | 1 | 0.12 | 0 | 0 | 0 | 14 |
-| MSFT | 29 | 1 | 0.12 | 0 | 0 | 0 | 12 |
-| NKE | 6 | 0 | 0.00 | 0 | 0 | 0 | 21 |
-| NVDA | 107 | 7 | 0.83 | 0 | 0 | 0 | 12 |
-| PFE | 10 | 0 | 0.00 | 0 | 0 | 0 | 20 |
-| TSLA | 50 | 3 | 0.36 | 1 | 0 | 1 | 13 |
-| WFC | 3 | 0 | 0.00 | 0 | 0 | 0 | 18 |
+| INTC | 22 | 3 | 0.35 | 0 | 0 | 0 | 23 |
+| JPM | 16 | 0 | 0.00 | 0 | 0 | 0 | 14 |
+| META | 17 | 1 | 0.12 | 0 | 0 | 0 | 15 |
+| MSFT | 29 | 1 | 0.12 | 0 | 0 | 0 | 13 |
+| NKE | 6 | 0 | 0.00 | 0 | 0 | 0 | 22 |
+| NVDA | 107 | 7 | 0.82 | 0 | 0 | 0 | 12 |
+| PFE | 11 | 0 | 0.00 | 0 | 0 | 0 | 20 |
+| TSLA | 50 | 3 | 0.35 | 1 | 0 | 1 | 14 |
+| WFC | 3 | 0 | 0.00 | 0 | 0 | 0 | 19 |
 | XOM | 10 | 0 | 0.00 | 0 | 0 | 0 | 21 |
 | ZION | 3 | 0 | 0.00 | 0 | 0 | 0 | 18 |
 
