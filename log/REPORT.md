@@ -1,36 +1,36 @@
 # Aetherius Forward Test — Live Report
 
-- Runs: 68 (2026-10-16T08:12:28Z → 2026-12-23T08:45:49Z), ~9.7 weeks
+- Runs: 69 (2026-10-16T08:12:28Z → 2026-12-24T08:49:10Z), ~9.9 weeks
 - Watchlist SHA-256: `5bde996cb7b19a6cb1af4cf24ecde6c6fce73a71d7731a8d8cdf337154fca3d0`
 - Matched observations logged: 401
-- Shippable flags: 19 (2.0 per week across the whole list)
-- Runs with fetch errors: 67
+- Shippable flags: 19 (1.9 per week across the whole list)
+- Runs with fetch errors: 68
 
 ## Alert burden by name
 
-News fetch failures count runs (of 68) in which GDELT returned nothing for that name; those days are coverage gaps, not quiet days.
+News fetch failures count runs (of 69) in which GDELT returned nothing for that name; those days are coverage gaps, not quiet days.
 
 | Ticker | Matched obs | Flags | Flags / week | Labeled | Material | Not material | News fetch failures |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| AAPL | 16 | 0 | 0.00 | 0 | 0 | 0 | 14 |
-| AMZN | 18 | 0 | 0.00 | 0 | 0 | 0 | 61 |
+| AAPL | 16 | 0 | 0.00 | 0 | 0 | 0 | 15 |
+| AMZN | 18 | 0 | 0.00 | 0 | 0 | 0 | 62 |
 | BA | 4 | 0 | 0.00 | 0 | 0 | 0 | 24 |
 | BAC | 9 | 0 | 0.00 | 0 | 0 | 0 | 14 |
-| COIN | 6 | 0 | 0.00 | 0 | 0 | 0 | 25 |
+| COIN | 6 | 0 | 0.00 | 0 | 0 | 0 | 26 |
 | DIS | 10 | 1 | 0.10 | 0 | 0 | 0 | 24 |
-| GM | 10 | 0 | 0.00 | 0 | 0 | 0 | 27 |
-| GOOGL | 30 | 3 | 0.31 | 0 | 0 | 0 | 13 |
+| GM | 10 | 0 | 0.00 | 0 | 0 | 0 | 28 |
+| GOOGL | 30 | 3 | 0.30 | 0 | 0 | 0 | 13 |
 | GS | 13 | 0 | 0.00 | 0 | 0 | 0 | 19 |
-| INTC | 22 | 3 | 0.31 | 0 | 0 | 0 | 26 |
+| INTC | 22 | 3 | 0.30 | 0 | 0 | 0 | 26 |
 | JPM | 17 | 0 | 0.00 | 0 | 0 | 0 | 16 |
 | META | 17 | 1 | 0.10 | 0 | 0 | 0 | 17 |
 | MSFT | 29 | 1 | 0.10 | 0 | 0 | 0 | 14 |
-| NKE | 8 | 0 | 0.00 | 0 | 0 | 0 | 24 |
-| NVDA | 115 | 7 | 0.72 | 0 | 0 | 0 | 12 |
+| NKE | 8 | 0 | 0.00 | 0 | 0 | 0 | 25 |
+| NVDA | 115 | 7 | 0.71 | 0 | 0 | 0 | 12 |
 | PFE | 11 | 0 | 0.00 | 0 | 0 | 0 | 22 |
-| TSLA | 50 | 3 | 0.31 | 1 | 0 | 1 | 19 |
+| TSLA | 50 | 3 | 0.30 | 1 | 0 | 1 | 20 |
 | WFC | 3 | 0 | 0.00 | 0 | 0 | 0 | 21 |
-| XOM | 10 | 0 | 0.00 | 0 | 0 | 0 | 21 |
+| XOM | 10 | 0 | 0.00 | 0 | 0 | 0 | 22 |
 | ZION | 3 | 0 | 0.00 | 0 | 0 | 0 | 20 |
 
 ## Precision (human-labeled)
