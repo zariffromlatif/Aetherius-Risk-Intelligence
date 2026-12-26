@@ -1,20 +1,20 @@
 # Aetherius Forward Test — Live Report
 
-- Runs: 70 (2026-10-16T08:12:28Z → 2026-12-25T08:58:43Z), ~10.0 weeks
+- Runs: 71 (2026-10-16T08:12:28Z → 2026-12-26T08:37:41Z), ~10.1 weeks
 - Watchlist SHA-256: `5bde996cb7b19a6cb1af4cf24ecde6c6fce73a71d7731a8d8cdf337154fca3d0`
-- Matched observations logged: 403
+- Matched observations logged: 404
 - Shippable flags: 19 (1.9 per week across the whole list)
-- Runs with fetch errors: 69
+- Runs with fetch errors: 70
 
 ## Alert burden by name
 
-News fetch failures count runs (of 70) in which GDELT returned nothing for that name; those days are coverage gaps, not quiet days.
+News fetch failures count runs (of 71) in which GDELT returned nothing for that name; those days are coverage gaps, not quiet days.
 
 | Ticker | Matched obs | Flags | Flags / week | Labeled | Material | Not material | News fetch failures |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| AAPL | 17 | 0 | 0.00 | 0 | 0 | 0 | 16 |
-| AMZN | 18 | 0 | 0.00 | 0 | 0 | 0 | 63 |
-| BA | 4 | 0 | 0.00 | 0 | 0 | 0 | 25 |
+| AAPL | 17 | 0 | 0.00 | 0 | 0 | 0 | 17 |
+| AMZN | 19 | 0 | 0.00 | 0 | 0 | 0 | 64 |
+| BA | 4 | 0 | 0.00 | 0 | 0 | 0 | 26 |
 | BAC | 9 | 0 | 0.00 | 0 | 0 | 0 | 15 |
 | COIN | 6 | 0 | 0.00 | 0 | 0 | 0 | 27 |
 | DIS | 10 | 1 | 0.10 | 0 | 0 | 0 | 24 |
@@ -26,11 +26,11 @@ News fetch failures count runs (of 70) in which GDELT returned nothing for that 
 | META | 17 | 1 | 0.10 | 0 | 0 | 0 | 17 |
 | MSFT | 29 | 1 | 0.10 | 0 | 0 | 0 | 14 |
 | NKE | 8 | 0 | 0.00 | 0 | 0 | 0 | 26 |
-| NVDA | 116 | 7 | 0.70 | 0 | 0 | 0 | 13 |
+| NVDA | 116 | 7 | 0.69 | 0 | 0 | 0 | 13 |
 | PFE | 11 | 0 | 0.00 | 0 | 0 | 0 | 22 |
 | TSLA | 50 | 3 | 0.30 | 1 | 0 | 1 | 21 |
 | WFC | 3 | 0 | 0.00 | 0 | 0 | 0 | 22 |
-| XOM | 10 | 0 | 0.00 | 0 | 0 | 0 | 22 |
+| XOM | 10 | 0 | 0.00 | 0 | 0 | 0 | 23 |
 | ZION | 3 | 0 | 0.00 | 0 | 0 | 0 | 21 |
 
 ## Precision (human-labeled)
