@@ -1,35 +1,35 @@
 # Aetherius Forward Test — Live Report
 
-- Runs: 73 (2026-10-16T08:12:28Z → 2026-12-28T09:46:56Z), ~10.4 weeks
+- Runs: 74 (2026-10-16T08:12:28Z → 2026-12-29T09:31:07Z), ~10.6 weeks
 - Watchlist SHA-256: `5bde996cb7b19a6cb1af4cf24ecde6c6fce73a71d7731a8d8cdf337154fca3d0`
-- Matched observations logged: 417
+- Matched observations logged: 424
 - Shippable flags: 19 (1.8 per week across the whole list)
-- Runs with fetch errors: 72
+- Runs with fetch errors: 73
 
 ## Alert burden by name
 
-News fetch failures count runs (of 73) in which GDELT returned nothing for that name; those days are coverage gaps, not quiet days.
+News fetch failures count runs (of 74) in which GDELT returned nothing for that name; those days are coverage gaps, not quiet days.
 
 | Ticker | Matched obs | Flags | Flags / week | Labeled | Material | Not material | News fetch failures |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | AAPL | 17 | 0 | 0.00 | 0 | 0 | 0 | 17 |
-| AMZN | 20 | 0 | 0.00 | 0 | 0 | 0 | 66 |
+| AMZN | 20 | 0 | 0.00 | 0 | 0 | 0 | 67 |
 | BA | 6 | 0 | 0.00 | 0 | 0 | 0 | 26 |
-| BAC | 9 | 0 | 0.00 | 0 | 0 | 0 | 15 |
+| BAC | 9 | 0 | 0.00 | 0 | 0 | 0 | 16 |
 | COIN | 6 | 0 | 0.00 | 0 | 0 | 0 | 27 |
-| DIS | 10 | 1 | 0.10 | 0 | 0 | 0 | 25 |
-| GM | 10 | 0 | 0.00 | 0 | 0 | 0 | 29 |
-| GOOGL | 30 | 3 | 0.29 | 0 | 0 | 0 | 15 |
+| DIS | 11 | 1 | 0.09 | 0 | 0 | 0 | 25 |
+| GM | 11 | 0 | 0.00 | 0 | 0 | 0 | 29 |
+| GOOGL | 31 | 3 | 0.28 | 0 | 0 | 0 | 15 |
 | GS | 13 | 0 | 0.00 | 0 | 0 | 0 | 20 |
-| INTC | 23 | 3 | 0.29 | 0 | 0 | 0 | 27 |
+| INTC | 23 | 3 | 0.28 | 0 | 0 | 0 | 27 |
 | JPM | 17 | 0 | 0.00 | 0 | 0 | 0 | 16 |
-| META | 17 | 1 | 0.10 | 0 | 0 | 0 | 17 |
-| MSFT | 29 | 1 | 0.10 | 0 | 0 | 0 | 14 |
+| META | 17 | 1 | 0.09 | 0 | 0 | 0 | 18 |
+| MSFT | 29 | 1 | 0.09 | 0 | 0 | 0 | 14 |
 | NKE | 8 | 0 | 0.00 | 0 | 0 | 0 | 27 |
-| NVDA | 125 | 7 | 0.67 | 0 | 0 | 0 | 13 |
+| NVDA | 127 | 7 | 0.66 | 0 | 0 | 0 | 14 |
 | PFE | 11 | 0 | 0.00 | 0 | 0 | 0 | 22 |
-| TSLA | 50 | 3 | 0.29 | 1 | 0 | 1 | 21 |
-| WFC | 3 | 0 | 0.00 | 0 | 0 | 0 | 23 |
+| TSLA | 51 | 3 | 0.28 | 1 | 0 | 1 | 21 |
+| WFC | 4 | 0 | 0.00 | 0 | 0 | 0 | 23 |
 | XOM | 10 | 0 | 0.00 | 0 | 0 | 0 | 23 |
 | ZION | 3 | 0 | 0.00 | 0 | 0 | 0 | 22 |
 
